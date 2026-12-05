@@ -4,15 +4,15 @@
     "repository": "gdhucoder/xianyun-releases",
     "releasesUrl": "https://github.com/gdhucoder/xianyun-releases/releases"
   },
-  "generatedAt": "2026-12-04T10:51:45.111Z",
+  "generatedAt": "2026-12-05T03:12:31.994Z",
   "collectionIntervalDays": 1,
   "totals": {
     "macosInstallerDownloads": 46,
-    "windowsPackageDownloads": 41,
+    "windowsPackageDownloads": 55,
     "identifiableUpdateDownloads": 54,
     "updateMetadataDownloads": 108,
     "modelDownloads": 15,
-    "appPackageDownloads": 141
+    "appPackageDownloads": 155
   },
   "versions": [
     {
@@ -40,140 +40,140 @@
       "tagName": "v0.1.18",
       "publishedAt": "2026-08-15T18:09:53Z",
       "macosInstallerDownloads": 2,
-      "windowsPackageDownloads": 3,
+      "windowsPackageDownloads": 4,
       "identifiableUpdateDownloads": 2,
       "updateMetadataDownloads": 17,
-      "appPackageDownloads": 7
+      "appPackageDownloads": 8
     },
     {
       "version": "0.1.17",
       "tagName": "v0.1.17",
       "publishedAt": "2026-08-15T14:11:51Z",
       "macosInstallerDownloads": 1,
-      "windowsPackageDownloads": 1,
+      "windowsPackageDownloads": 2,
       "identifiableUpdateDownloads": 1,
       "updateMetadataDownloads": 1,
-      "appPackageDownloads": 3
+      "appPackageDownloads": 4
     },
     {
       "version": "0.1.16",
       "tagName": "v0.1.16",
       "publishedAt": "2026-08-14T01:25:47Z",
       "macosInstallerDownloads": 1,
-      "windowsPackageDownloads": 2,
+      "windowsPackageDownloads": 3,
       "identifiableUpdateDownloads": 2,
       "updateMetadataDownloads": 5,
-      "appPackageDownloads": 5
+      "appPackageDownloads": 6
     },
     {
       "version": "0.1.15",
       "tagName": "v0.1.15",
       "publishedAt": "2026-08-13T09:29:01Z",
       "macosInstallerDownloads": 1,
-      "windowsPackageDownloads": 2,
+      "windowsPackageDownloads": 3,
       "identifiableUpdateDownloads": 1,
       "updateMetadataDownloads": 3,
-      "appPackageDownloads": 4
+      "appPackageDownloads": 5
     },
     {
       "version": "0.1.14",
       "tagName": "v0.1.14",
       "publishedAt": "2026-08-13T08:42:04Z",
       "macosInstallerDownloads": 1,
-      "windowsPackageDownloads": 2,
+      "windowsPackageDownloads": 3,
       "identifiableUpdateDownloads": 1,
       "updateMetadataDownloads": 4,
-      "appPackageDownloads": 4
+      "appPackageDownloads": 5
     },
     {
       "version": "0.1.13",
       "tagName": "v0.1.13",
       "publishedAt": "2026-08-13T06:29:03Z",
       "macosInstallerDownloads": 1,
-      "windowsPackageDownloads": 2,
+      "windowsPackageDownloads": 3,
       "identifiableUpdateDownloads": 1,
       "updateMetadataDownloads": 2,
-      "appPackageDownloads": 4
+      "appPackageDownloads": 5
     },
     {
       "version": "0.1.12",
       "tagName": "v0.1.12",
       "publishedAt": "2026-08-12T07:40:13Z",
       "macosInstallerDownloads": 1,
-      "windowsPackageDownloads": 2,
+      "windowsPackageDownloads": 3,
       "identifiableUpdateDownloads": 2,
       "updateMetadataDownloads": 6,
-      "appPackageDownloads": 5
+      "appPackageDownloads": 6
     },
     {
       "version": "0.1.11",
       "tagName": "v0.1.11",
       "publishedAt": "2026-08-12T06:02:25Z",
       "macosInstallerDownloads": 1,
-      "windowsPackageDownloads": 1,
+      "windowsPackageDownloads": 2,
       "identifiableUpdateDownloads": 1,
       "updateMetadataDownloads": 2,
-      "appPackageDownloads": 3
+      "appPackageDownloads": 4
     },
     {
       "version": "0.1.10",
       "tagName": "v0.1.10",
       "publishedAt": "2026-08-12T01:11:44Z",
       "macosInstallerDownloads": 2,
-      "windowsPackageDownloads": 2,
+      "windowsPackageDownloads": 3,
       "identifiableUpdateDownloads": 1,
       "updateMetadataDownloads": 3,
-      "appPackageDownloads": 5
+      "appPackageDownloads": 6
     },
     {
       "version": "0.1.9",
       "tagName": "v0.1.9",
       "publishedAt": "2026-08-04T03:50:20Z",
       "macosInstallerDownloads": 3,
-      "windowsPackageDownloads": 3,
+      "windowsPackageDownloads": 4,
       "identifiableUpdateDownloads": 2,
       "updateMetadataDownloads": 8,
-      "appPackageDownloads": 8
+      "appPackageDownloads": 9
     },
     {
       "version": "0.1.8",
       "tagName": "v0.1.8",
       "publishedAt": "2026-07-31T00:37:37Z",
       "macosInstallerDownloads": 4,
-      "windowsPackageDownloads": 3,
+      "windowsPackageDownloads": 4,
       "identifiableUpdateDownloads": 2,
       "updateMetadataDownloads": 4,
-      "appPackageDownloads": 9
+      "appPackageDownloads": 10
     },
     {
       "version": "0.1.7",
       "tagName": "v0.1.7",
       "publishedAt": "2026-07-29T10:14:44Z",
       "macosInstallerDownloads": 5,
-      "windowsPackageDownloads": 2,
+      "windowsPackageDownloads": 3,
       "identifiableUpdateDownloads": 3,
       "updateMetadataDownloads": 7,
-      "appPackageDownloads": 10
+      "appPackageDownloads": 11
     },
     {
       "version": "0.1.6",
       "tagName": "v0.1.6",
       "publishedAt": "2026-07-25T17:56:38Z",
       "macosInstallerDownloads": 6,
-      "windowsPackageDownloads": 4,
+      "windowsPackageDownloads": 5,
       "identifiableUpdateDownloads": 4,
       "updateMetadataDownloads": 5,
-      "appPackageDownloads": 14
+      "appPackageDownloads": 15
     },
     {
       "version": "0.1.5",
       "tagName": "v0.1.5",
       "publishedAt": "2026-07-20T05:53:06Z",
       "macosInstallerDownloads": 2,
-      "windowsPackageDownloads": 4,
+      "windowsPackageDownloads": 5,
       "identifiableUpdateDownloads": 2,
       "updateMetadataDownloads": 7,
-      "appPackageDownloads": 8
+      "appPackageDownloads": 9
     },
     {
       "version": "0.1.4",
@@ -1338,6 +1338,15 @@
       "updateMetadataDownloads": 108,
       "modelDownloads": 15,
       "appPackageDownloads": 141
+    },
+    {
+      "capturedAt": "2026-12-05T03:12:31.994Z",
+      "macosInstallerDownloads": 46,
+      "windowsPackageDownloads": 55,
+      "identifiableUpdateDownloads": 54,
+      "updateMetadataDownloads": 108,
+      "modelDownloads": 15,
+      "appPackageDownloads": 155
     }
   ],
   "countingNotes": {

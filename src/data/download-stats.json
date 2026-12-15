@@ -4,7 +4,7 @@
     "repository": "gdhucoder/xianyun-releases",
     "releasesUrl": "https://github.com/gdhucoder/xianyun-releases/releases"
   },
-  "generatedAt": "2026-12-14T09:44:44.905Z",
+  "generatedAt": "2026-12-15T15:50:35.402Z",
   "collectionIntervalDays": 1,
   "totals": {
     "macosInstallerDownloads": 46,
@@ -1422,6 +1422,15 @@
     },
     {
       "capturedAt": "2026-12-14T09:44:44.905Z",
+      "macosInstallerDownloads": 46,
+      "windowsPackageDownloads": 55,
+      "identifiableUpdateDownloads": 54,
+      "updateMetadataDownloads": 108,
+      "modelDownloads": 15,
+      "appPackageDownloads": 155
+    },
+    {
+      "capturedAt": "2026-12-15T15:50:35.402Z",
       "macosInstallerDownloads": 46,
       "windowsPackageDownloads": 55,
       "identifiableUpdateDownloads": 54,
